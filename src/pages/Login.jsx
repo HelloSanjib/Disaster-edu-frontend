@@ -36,9 +36,7 @@ const Login = () => {
 
       <div className="max-w-md w-full glass rounded-2xl p-8 z-10 shadow-2xl border border-white/20">
         <div className="text-center mb-10">
-          <div className="mx-auto h-16 w-16 bg-gradient-to-br from-red-500 to-orange-500 flex items-center justify-center rounded-2xl shadow-lg mb-4">
-            <ShieldAlert className="h-8 w-8 text-white" />
-          </div>
+          <img src="/favicon.png" alt="DisasterEdu Logo" className="mx-auto h-16 w-16 object-contain rounded-2xl shadow-lg mb-4" />
           <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight">Welcome Back</h2>
           <p className="mt-2 text-sm text-slate-600">
             Sign in to access your dashboard and alerts

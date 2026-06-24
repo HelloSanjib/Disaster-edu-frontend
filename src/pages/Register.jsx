@@ -49,9 +49,7 @@ const Register = () => {
 
       <div className="max-w-md w-full glass rounded-2xl p-8 z-10 shadow-2xl border border-white/20">
         <div className="text-center mb-8">
-          <div className="mx-auto h-16 w-16 bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center rounded-2xl shadow-lg mb-4">
-            <UserPlus className="h-8 w-8 text-white" />
-          </div>
+          <img src="/favicon.png" alt="DisasterEdu Logo" className="mx-auto h-16 w-16 object-contain rounded-2xl shadow-lg mb-4" />
           <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight">Create Account</h2>
           <p className="mt-2 text-sm text-slate-600">
             Join the preparedness network
